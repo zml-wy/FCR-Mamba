@@ -27,7 +27,6 @@ For small CPU checks, run `bash create_env.sh cpu`, activate `fcr-mamba-cpu`, an
 
 Download and arrange the seven benchmark files under `./dataset/` using the paths in the dataset guide. [Download sources and file layout](dataset/README.md)
 
-Traffic and Electricity use chronological 70/10/20 training, validation, and test splits. ETTh1 uses the standard fixed ETT split. PEMS03, PEMS04, PEMS07, and PEMS08 use chronological 70/10/20 splits with windows drawn wholly within each split. The loaders fit their scalers only on training rows. PEMS uses no calendar tokens (`D = 0`). Traffic, Electricity, and ETTh1 use calendar marks via their frozen profiles.
 
 ## Train and evaluate
 
