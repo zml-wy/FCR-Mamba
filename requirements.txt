@@ -1,0 +1,9 @@
+# Python 3.11. Install the matching PyTorch build with create_env.sh.
+torch==2.5.1
+numpy==1.26.4
+pandas==2.3.3
+scikit-learn==1.7.2
+
+# CUDA extensions are installed by create_env.sh from matching upstream wheels.
+# mamba-ssm==2.3.0
+# causal-conv1d==1.6.0
